@@ -1,0 +1,12 @@
+{
+  "name": "awesome-audit-skills",
+  "description": "Audit skills for bugs that ordinary tests tend to miss",
+  "owner": { "name": "Awais Ibrar" },
+  "plugins": [
+    {
+      "name": "audit-skills",
+      "description": "Audits for money handling, right-to-left layouts, and React Native over-the-air updates",
+      "source": "./"
+    }
+  ]
+}
